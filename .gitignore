@@ -1,0 +1,20 @@
+# Keil build outputs and intermediate files
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.build_log.htm
+
+# Keil user-specific IDE state
+*.uvoptx
+*.uvguix*
+
+# Local VS Code settings
+.vscode/
+
+# CMSIS libraries not used by the Keil project
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
